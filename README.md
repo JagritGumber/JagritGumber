@@ -12,7 +12,7 @@ building load balancers and ai infra at algo one ai, and native rust tools at [w
 ### built
 - **[expander-mcp](https://github.com/JagritGumber/expander-mcp)**: local-first prompt expander for mcp agents
 - **[kibby](https://github.com/JagritGumber/kibby)**: my arch + hyprland + quickshell desktop, packaged to install
-- **[cratty](https://github.com/JagritGumber/cratty)**: rust terminal + code editor with lsp and voice workflows
+- **[cratty](https://github.com/JagritGumber/cratty)**: rust terminal + code editor with lsp and voice workflows. got bored of terminals
 - **[molt.tui](https://github.com/JagritGumber/molt.tui)**: terminal personal agent
 
 ### halted

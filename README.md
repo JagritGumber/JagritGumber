@@ -1,6 +1,6 @@
 hey, i'm jagrit. 21, delhi.
 
-building load balancers and ai infra at algo one ai, and native rust tools at [world's smallest studio](https://github.com/worldssmalleststudio).
+building whatever i feel like at [world's smallest studio](https://github.com/worldssmalleststudio).
 
 ### world's smallest studio
 - **[iss](https://github.com/worldssmalleststudio/iss)**: tailwind css for native rust desktop apps ([docs](https://iss.worldssmalleststudio.com))

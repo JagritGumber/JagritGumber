@@ -4,12 +4,14 @@ building whatever i feel like at [world's smallest studio](https://github.com/wo
 
 ### world's smallest studio
 - **[iss](https://github.com/worldssmalleststudio/iss)**: tailwind css for native rust desktop apps ([docs](https://iss.worldssmalleststudio.com))
+- **[peeks](https://github.com/worldssmalleststudio/peeks)**: a pixel face for every user of your app, made from their name. react, rust and python ([try your name](https://peeks.worldssmalleststudio.com))
 
 ### building
 - **[junco](https://github.com/JagritGumber/junco)**: linux mail + calendar client, people-first inbox, no electron
 - **[vidful](https://youtu.be/qPma_dteUD8)**: cursor-following screen recorder + editor in rust for hyprland
 
 ### built
+- **[redcell](https://github.com/JagritGumber/redcell)**: a react app in a native window with no browser in it, drawn by blood. prototype
 - **[expander-mcp](https://github.com/JagritGumber/expander-mcp)**: local-first prompt expander for mcp agents
 - **[kibby](https://github.com/JagritGumber/kibby)**: my arch + hyprland + quickshell desktop, packaged to install
 - **[cratty](https://github.com/JagritGumber/cratty)**: rust terminal + code editor with lsp and voice workflows. got bored of terminals

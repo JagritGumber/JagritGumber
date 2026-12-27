@@ -7,10 +7,10 @@ building whatever i feel like at [world's smallest studio](https://github.com/wo
 - **[peeks](https://github.com/worldssmalleststudio/peeks)**: a pixel face for every user of your app, made from their name. react, rust and python ([try your name](https://peeks.worldssmalleststudio.com))
 
 ### building
-- **[junco](https://github.com/JagritGumber/junco)**: linux mail + calendar client, people-first inbox, no electron
 - **[vidful](https://youtu.be/qPma_dteUD8)**: cursor-following screen recorder + editor in rust for hyprland
 
 ### built
+- **[junco](https://github.com/JagritGumber/junco)**: linux mail + calendar client, people-first inbox, no electron
 - **[redcell](https://github.com/JagritGumber/redcell)**: a react app in a native window with no browser in it, drawn by blood. prototype
 - **[expander-mcp](https://github.com/JagritGumber/expander-mcp)**: local-first prompt expander for mcp agents
 - **[kibby](https://github.com/JagritGumber/kibby)**: my arch + hyprland + quickshell desktop, packaged to install

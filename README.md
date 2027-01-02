@@ -10,6 +10,7 @@ building whatever i feel like at [world's smallest studio](https://github.com/wo
 - **[vidful](https://youtu.be/qPma_dteUD8)**: cursor-following screen recorder + editor in rust for hyprland
 
 ### built
+- **[why-terminal](https://github.com/itsroboki/why-terminal)**: small trading terminal drawn by blood. click the day a share price jumped and it tells you why, with the page of the company's own report
 - **[junco](https://github.com/JagritGumber/junco)**: linux mail + calendar client, people-first inbox, no electron
 - **[redcell](https://github.com/JagritGumber/redcell)**: a react app in a native window with no browser in it, drawn by blood. prototype
 - **[expander-mcp](https://github.com/JagritGumber/expander-mcp)**: local-first prompt expander for mcp agents
